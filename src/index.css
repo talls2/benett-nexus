@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nexus-main: #60A5FA;
+  --color-nexus-creative: #F472B6;
+  --color-nexus-dark: #030712;
+}
+
+:root {
+  background-color: var(--color-nexus-dark);
+  color: white;
+}
+
+/* Custom Glow Effect */
+.glow-mesh {
+  background-image: 
+    radial-gradient(at 0% 0%, hsla(223,100%,10%,1) 0, transparent 50%), 
+    radial-gradient(at 50% 0%, hsla(225,100%,15%,1) 0, transparent 50%), 
+    radial-gradient(at 100% 0%, hsla(339,49%,10%,1) 0, transparent 50%);
+}
